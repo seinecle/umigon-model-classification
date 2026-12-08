@@ -1,7 +1,10 @@
 # Data structures to support text classification tasks
 
+`Document` carries the text, classification results and decisions consumed by [Umigon core](https://github.com/seinecle/umigon-family/tree/HEAD/umigon-core) and its [explanation module](https://github.com/seinecle/umigon-family/tree/HEAD/umigon-explain). `BooleanCondition`, `ResultOneHeuristics` and `Decision` represent the evidence used to reach a classification. The separate `umigon-model` dependency supplies the text fragments.
+
 # License
-See the [license](LICENSE.md) file. These data and code can be used for non commercial *and commercial* purposes.
+
+[MIT License](LICENSE.md).
 
 # Credit
 For academic use, cite this reference:

@@ -108,6 +108,11 @@ public class BooleanCondition implements Serializable {
     }
 
     public void setConditionName(String conditionName) {
+        // Earlier English lexicons used this spelling in the rule for "hopelessly".
+        if ("isImmediatelyPrecededByPriorPositiveAssociation".equals(conditionName.trim())) {
+            this.booleanConditionEnum = BooleanConditionEnum.isImmediatelyPrecededByPositivePriorAssociation;
+            return;
+        }
         boolean isValidConditionName = false;
         for (BooleanCondition.BooleanConditionEnum c : BooleanCondition.BooleanConditionEnum.values()) {
             if (c.name().equals(conditionName.trim())) {
